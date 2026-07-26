@@ -5,7 +5,7 @@ Taco shop
 
     <head>
         <meta charset="UTF-8">
-        <meta name="author" content="<Murad Hosaain">
+        <meta name="author" content="<author">
         <meta name="description" content="The Official Website for The Little Taco Shop">
         <title>The Little Taco Shop</title>
         <link rel="icon" href="🌮" type="image/x-icon">
