@@ -7,7 +7,7 @@ Taco shop
         <meta charset="UTF-8">
         <meta name="author" content="<author">
         <meta name="description" content="The Official Website for The Taco Shop">
-        <title>The The Taco Shop</title>
+        <title>The Taco Shop</title>
         <link rel="icon" href="🌮" type="image/x-icon">
         <link rel="stylesheet" href="css/style.css"> 
     </head>
@@ -119,7 +119,7 @@ Taco shop
                </article>
             </main>
         <footer>
-            <p>Copyright &copy;The Little Taco Shop</p>
+            <p>Copyright &copy;The Taco Shop</p>
         </footer>
      </body>
 </htnml>
