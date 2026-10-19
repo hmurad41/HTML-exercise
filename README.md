@@ -6,19 +6,19 @@ Taco shop
     <head>
         <meta charset="UTF-8">
         <meta name="author" content="<author">
-        <meta name="description" content="The Official Website for The Little Taco Shop">
-        <title>The Little Taco Shop</title>
+        <meta name="description" content="The Official Website for The Taco Shop">
+        <title>The The Taco Shop</title>
         <link rel="icon" href="🌮" type="image/x-icon">
         <link rel="stylesheet" href="css/style.css"> 
     </head>
 
      <body>
        <heder>
-        <h1>Welcome to The Little Taco Shop</h1>
+        <h1>Welcome to The Taco Shop</h1>
          <nav>
             <ul>
                 <li> 
-                    <a href="#about">About <abbr title="The Little Taco Shop">LTS</abbr></a>
+                    <a href="#about">About <abbr title="The Taco Shop">LTS</abbr></a>
                 </li>
                 <li> 
                     <a href="#menu">Menu</a>
@@ -32,7 +32,7 @@ Taco shop
             </ul>
          </nav>
            <figure>
-            <img src="HTML & CSS EXERCISE\Freecodecamp Projects Image\tacos & drinks.webp" alt="tacos & drinks"
+            <img src="HTML & CSS EXERCISE\Projects Image\tacos & drinks.webp" alt="tacos & drinks"
             title="We love tacos!" width="250" height="250">
               <figcaption>
                 Tacos and a Drink.
@@ -43,9 +43,9 @@ Taco shop
 
             <main>
               <article id="about">
-                <h2>About <abbr title="The little Taco Shop">LTS</abbr></h2>
+                <h2>About <abbr title="The Taco Shop">LTS</abbr></h2>
                 <p>
-                    <abbr title="The little Taco Shop">LTS</abbr> was founded 
+                    <abbr title="The Taco Shop">LTS</abbr> was founded 
                     in <time datetime="2022">2022.</time> Our shop was bulit
                     from a <strong>love of tocas</strong> 🌮🌮🌮. We hope shop adds a unique and 
                     mouthwatering flavour of tacos food in our small town.
